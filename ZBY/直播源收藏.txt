@@ -1,3 +1,9 @@
 https://live.zbds.top/tv/iptv4.txt
 
 https://raw.githubusercontent.com/YanG-1989/m3u/refs/heads/main/Migu.m3u
+
+https://cdn.jsdelivr.net/gh/Lightconer/TVBox-Sources@main/output/live.txt
+
+https://cdn.jsdelivr.net/gh/Lightconer/TVBox-Sources@main/output/live.m3u
+
+https://cdn.jsdelivr.net/gh/Lightconer/TVBox-Sources@main/output/tvbox.json
