@@ -7,3 +7,7 @@ https://cdn.jsdelivr.net/gh/Lightconer/TVBox-Sources@main/output/live.txt
 https://cdn.jsdelivr.net/gh/Lightconer/TVBox-Sources@main/output/live.m3u
 
 https://cdn.jsdelivr.net/gh/Lightconer/TVBox-Sources@main/output/tvbox.json
+
+https://cdn.jsdelivr.net/gh/Qingyxiong/live-sources@main/
+https://fastly.jsdelivr.net/gh/Qingyxiong/live-sources@main/
+https://raw.githubusercontent.com/Qingyxiong/live-sources/main/
