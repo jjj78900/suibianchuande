@@ -1,0 +1,13 @@
+{
+  "name": "555-movie-clean",
+  "version": "1.1.0",
+  "private": true,
+  "description": "555影库 · 无广告纯净版 + 午夜蓝光/精品作品（Node 聚合站）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
